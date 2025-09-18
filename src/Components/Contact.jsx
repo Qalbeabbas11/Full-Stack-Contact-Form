@@ -1,4 +1,3 @@
-import { Section } from "lucide-react";
 import React from "react";
 import Swal from "sweetalert2";
 
@@ -33,44 +32,30 @@ const Contact = () => {
   };
 
   return (
-    <>
-      <div className="Contact ">
-        <form className="" onSubmit={onSubmit}>
-          <h1 className="text-4xl mb-5 font-bold text-center ">Contact Us</h1>
-          <div className="box">
-            <label>Full Name</label>
-            <input
-              className=""
-              type="text"
-              placeholder="Enter your name"
-              name="name"
-              required
-            />
-          </div>
-          <div className="box">
-            <label>Email Address</label>
-            <input
-              className=""
-              type="email"
-              placeholder="Enter your email"
-              name="email"
-              required
-            />
-          </div>
-          <div className="box">
-            <label>Your Message</label>
-            <textarea
-              name="message"
-              className="message"
-              placeholder="Enter your message"
-              required
-            ></textarea>
-          </div>
+    <div className="Contact">
+      <form onSubmit={onSubmit}>
+        <h1 className="form-title">Contact Us</h1>
+        <div className="box">
+          <label>Full Name</label>
+          <input type="text" placeholder="Enter your name" name="name" required />
+        </div>
+        <div className="box">
+          <label>Email Address</label>
+          <input type="email" placeholder="Enter your email" name="email" required />
+        </div>
+        <div className="box">
+          <label>Your Message</label>
+          <textarea
+            name="message"
+            className="message"
+            placeholder="Enter your message"
+            required
+          ></textarea>
+        </div>
 
-          <button>Submit</button>
-        </form>
-      </div>
-    </>
+        <button>Submit</button>
+      </form>
+    </div>
   );
 };
 
